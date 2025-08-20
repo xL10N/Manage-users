@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block body %}
+    <h1 class="mt-7 mb-4 text-center">Select an option</h1>
+    <div class="container text-center">
+        <div class="row gy-3">
+           <div class="col-md-6 p2">
+                <div class="d-grid gap-2">
+                    <a href="{{ url_for('add_user')}}" class="btn btn-primary">Add user</a>
+                </div>
+           </div>
+           <div class="col-md-6">
+                <div class="d-grid gap-2">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('add_task')}}" class="btn btn-primary">Add task</a>
+                    </div>
+                </div>
+           </div>
+           <div class="col-md-6">
+                <div class="d-grid gap-2">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('query_users')}}" class="btn btn-info">Query users</a>
+                    </div>
+                </div>
+           </div>
+           <div class="col-md-6">
+                <div class="d-grid gap-2">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('query_tasks')}}" class="btn btn-info">Query tasks</a>
+                    </div>
+                </div>      
+           </div>
+           <div class="col-md-6">
+                <div class="d-grid gap-2">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('update_user')}}" class="btn btn-warning">Update user</a>
+                    </div>
+                </div>
+           </div>
+           <div class="col-md-6">
+                <div class="d-grid gap-2">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('update_task')}}" class="btn btn-warning">Update task</a>
+                    </div>
+                </div>
+           </div>
+           <div class="col-md-6">
+                <div class="d-grid gap-2">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('delete_user')}}" class="btn btn-danger">Delete user</a>
+                    </div>
+                </div>
+           </div>
+           <div class="col-md-6">
+                <div class="d-grid gap-2">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('delete_task')}}" class="btn btn-danger">Delete task</a>
+                    </div>
+                </div>
+           </div>
+        </div>
+    </div>
+{% endblock %}
